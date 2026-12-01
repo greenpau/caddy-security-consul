@@ -1,0 +1,4 @@
+interface:
+  display_name: "Caddy Consul Companion"
+  short_description: "Maintain Caddy Security Consul integration"
+  default_prompt: "Use $consul-companion to update and test a Caddy Consul adapter."
