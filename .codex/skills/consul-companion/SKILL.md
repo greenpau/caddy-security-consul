@@ -34,3 +34,6 @@ for deployment instructions.
 Keep the Caddy fixture entrypoint under `internal/consultest/caddy` so
 `go mod tidy` includes its standard Caddy module dependencies. The E2E
 tests and bundle check compile this fixture with read-only manifests.
+After changing dependency pins, run the complete gate with `GOWORK=off`.
+Check `go version -m tmp/caddy-consul` for the selected Caddy, Caddy
+Security, AuthCrunch, and Go Consul backend versions.

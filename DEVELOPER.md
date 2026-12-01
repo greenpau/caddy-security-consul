@@ -5,9 +5,9 @@ For installation and configuration, see the [user guide](USER_GUIDE.md).
 ## Local development and CI
 
 CI uses Go 1.26.11. Use `GOWORK=off` to verify the published modules selected
-by `go.mod`. This release uses Caddy Security v1.8.0, AuthCrunch v1.7.1, and
-the Go Consul backend v1.1.0. Create an ignored Go workspace when testing
-unpublished changes across those checkouts.
+by `go.mod`. This release uses Caddy v2.11.9, Caddy Security v1.8.1,
+AuthCrunch v1.7.1, and the Go Consul backend v1.1.0. Create an ignored Go
+workspace when testing unpublished changes across those checkouts.
 
 ```sh
 mkdir -p tmp/workspace

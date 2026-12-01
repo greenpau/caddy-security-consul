@@ -5,9 +5,9 @@ API keys, upstream OAuth login transactions, managed refresh and secrets.
 Build Caddy with the security app and this bundle:
 
 ```sh
-xcaddy build v2.11.7 \
-    --with github.com/greenpau/caddy-security@v1.8.0 \
-    --with github.com/greenpau/caddy-security-consul@v1.1.0
+xcaddy build v2.11.9 \
+    --with github.com/greenpau/caddy-security@v1.8.1 \
+    --with github.com/greenpau/caddy-security-consul@v1.1.1
 ```
 
 Select compatible release versions for production builds. A Go main package can
